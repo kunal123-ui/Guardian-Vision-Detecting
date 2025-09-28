@@ -1,0 +1,7 @@
+torch>=1.10.0
+torchvision
+opencv-python
+numpy
+pandas
+simpleaudio
+# winsound is part of stdlib on Windows; no pip package required
